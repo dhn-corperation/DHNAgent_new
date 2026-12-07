@@ -129,7 +129,7 @@ public class BMESendRequest implements ApplicationListener<ContextRefreshedEvent
             for (BMDataBean bmDataBean  : _list ) {
                 BMRequestBean sendBean = new BMRequestBean();
                 sendBean.setMsgid(bmDataBean.getMsgid());
-                sendBean.setPushalarm(bmDataBean.getPushalarm());
+                sendBean.setAdflag(bmDataBean.getPushalarm());
                 sendBean.setMessagetype(bmDataBean.getMessagetype());
                 sendBean.setMsg(bmDataBean.getMsg());
                 sendBean.setMsgsms(bmDataBean.getMsgsms());
