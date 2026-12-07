@@ -79,6 +79,8 @@
                     TITLE as title,
                     HEADER as header,
                     LINK AS link,
+                    AD_FLAG AS adflag,
+                    WIDE AS wide,
                     ATTACHMENTS as attachments,
                     SUPPLEMENT as supplement
                 FROM ${msg_table}
@@ -112,6 +114,8 @@
                     TITLE as title,
                     HEADER as header,
                     LINK AS link,
+                    AD_FLAG AS adflag,
+                    WIDE AS wide,
                     ATTACHMENTS as attachments,
                     SUPPLEMENT as supplement
                 FROM ${msg_table}
