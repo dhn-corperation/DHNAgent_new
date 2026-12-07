@@ -79,6 +79,7 @@
                     TITLE as title,
                     HEADER as header,
                     LINK AS link,
+                    PUSH_ALARM AS adflag,
                     ATTACHMENTS as attachments,
                     SUPPLEMENT as supplement
                 FROM ${msg_table}
@@ -112,6 +113,7 @@
                     TITLE as title,
                     HEADER as header,
                     LINK AS link,
+                    PUSH_ALARM AS adflag,
                     ATTACHMENTS as attachments,
                     SUPPLEMENT as supplement
                 FROM ${msg_table}
