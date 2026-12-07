@@ -79,7 +79,7 @@
                     TITLE as title,
                     HEADER as header,
                     LINK AS link,
-                    AD_FLAG AS adflag,
+                    PUSH_ALARM AS adflag,
                     WIDE AS wide,
                     ATTACHMENTS as attachments,
                     SUPPLEMENT as supplement
@@ -114,7 +114,7 @@
                     TITLE as title,
                     HEADER as header,
                     LINK AS link,
-                    AD_FLAG AS adflag,
+                    PUSH_ALARM AS adflag,
                     WIDE AS wide,
                     ATTACHMENTS as attachments,
                     SUPPLEMENT as supplement
